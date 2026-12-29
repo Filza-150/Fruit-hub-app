@@ -7,7 +7,11 @@ module.exports = {
   presets: [require("nativewind/preset")],
     darkMode: "class",
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+  badscript: ["BadScript"],
+},
+    },
   },
   plugins: [],
 }
