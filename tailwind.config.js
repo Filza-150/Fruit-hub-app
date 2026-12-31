@@ -10,6 +10,10 @@ module.exports = {
     extend: {
       fontFamily: {
   badscript: ["BadScript"],
+  jost: ["JostRegular"],
+      "jost-medium": ["JostMedium"],
+      "jost-semibold": ["JostSemiBold"],
+      "jost-bold": ["JostBold"],
 },
     },
   },

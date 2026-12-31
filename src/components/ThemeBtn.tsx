@@ -12,7 +12,7 @@ export default function ThemeBtn({text, route}:Btn) {
   return (
    <Pressable className="bg-[#FFA451] mt-1 w-[80%] h-12 rounded-md 
           justify-center" onPress={() => router.push(route)}>
-            <Text className="text-white text-center items-center text-xl">{text}</Text>
+            <Text className="text-white text-center items-center text-xl font-jost-medium">{text}</Text>
           </Pressable>
   )
 }
