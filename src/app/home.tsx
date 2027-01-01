@@ -29,17 +29,24 @@ export default function home() {
             <DishCard text='Honey lime combo' price='2,000'
              imageUrl={require("../../assets/images/Honey-Lime-Peach-Fruit-Salad-3-725x725-1-removebg-preview 1.png")}
              route={{
-    pathname: "./product",
-    params: {
-      text: "Honey lime combo",
-      price: "2,000",
-      image: require("../../assets/images/Honey-Lime-Peach-Fruit-Salad-3-725x725-1-removebg-preview 1.png").toString(),
-    },
+                pathname: "./product",
+                params: {
+                    text: "Honey lime combo",
+                    price: "2,000",
+            image: require("../../assets/images/Honey-Lime-Peach-Fruit-Salad-3-725x725-1-removebg-preview 1.png").toString(),
+ },
   }}
             />
             <DishCard text='Berry mango combo' price='8,000'
             imageUrl={require("../../assets/images/Glowing-Berry-Fruit-Salad-8-720x720-removebg-preview 1.png")}
-            route="./product"
+            route={{
+                pathname: "./product",
+                params: {
+                    text: "Berry mango combo",
+                    price: "8,000",
+            image: require("../../assets/images/Glowing-Berry-Fruit-Salad-8-720x720-removebg-preview 1.png").toString(),
+ },
+  }}
             />
         </View>
 
@@ -53,19 +60,40 @@ export default function home() {
             <View className='flex flex-row gap-4  w-[90%] mx-8'>
                 <DishCard text='Quinoa fruit salad' price='10,000'
             imageUrl={require("../../assets/images/breakfast-quinoa-and-red-fruit-salad-134061-1-removebg-preview 1.png")}
-            route="./product"
             className="bg-[#FFFAEB] w-36 h-44"
+            route={{
+                pathname: "./product",
+                params: {
+                    text: "Quinoa fruit salad",
+                    price: "10,000",
+            image: require("../../assets/images/breakfast-quinoa-and-red-fruit-salad-134061-1-removebg-preview 2.png").toString(),
+ },
+  }}
             />
 
             <DishCard text='Tropical fruit salad' price='10,000'
             imageUrl={require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png")}
-            route="./product"
             className="bg-[#FEF0F0] w-36 h-44"
+             route={{
+                pathname: "./product",
+                params: {
+                    text: "Tropical fruit salad",
+                    price: "10,000",
+            image: require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png").toString(),
+ },
+  }}
             />
             <DishCard text='Tropical fruit salad' price='10,000'
             imageUrl={require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png")}
-            route="./product"
             className="bg-[#FEF0F0] w-36 h-44"
+             route={{
+                pathname: "./product",
+                params: {
+                    text: "Tropical fruit salad",
+                    price: "10,000",
+            image: require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png").toString(),
+ },
+  }}
             />
             </View>
     </ScrollView>

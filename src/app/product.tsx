@@ -8,6 +8,9 @@ export default function product() {
     price: string;
     image: string;
   }>();
+  console.log("Text:", text);
+console.log("Price:", price);
+console.log("Image:", image);
   return (
    <View className='flex-1 items-center bg-[#FFA451] relative'>
     <View className=' w-full items-center my-10'>
@@ -15,16 +18,17 @@ export default function product() {
 
     <Image
           source={Number(image)}
-          className="w-64 h-64"
+          className="w-64 h-64 object-cover"
           resizeMode="contain"
         />
     </View>
     <View className='flex w-full h-[60%] bg-[#fff] absolute bottom-0 rounded-t-3xl'>
-       <Text className="text-[#27214D] font-jost-medium text-3xl">
+       <Text className="text-[#27214D] font-jost-medium text-4xl">
           {text}
         </Text>
 
-        <Text className="text-[#27214D] text-2xl mt-5">
+        <Text className="text-[#27214D] text-2xl mt-5 font-jost-medium">
+          <Image source={require("../../assets/images/Group (1).png")} />
           {price}
         </Text>
     </View>
