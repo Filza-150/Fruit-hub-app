@@ -14,7 +14,7 @@ export default function secondConfirmation() {
         <View className='w-[90%] my-12'>
                     <Text className='text-[#27214D] font-semibold text-xl pb-5 font-jost-medium'>
                         What is your firstname?</Text>
-                    <TextInput className='bg-[#F3F1F1] rounded-md w-full h-14' placeholder='Tony' />
+                    <TextInput className='bg-[#F3F1F1] rounded-lg w-full h-14' placeholder='Tony' />
                 </View>
         <ThemeBtn text="Start Ordering" route="./home" />
     </View>
