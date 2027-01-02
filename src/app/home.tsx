@@ -6,9 +6,14 @@ export default function home() {
   return (
     <ScrollView className='flex-1 bg-[#ffffff]'>
 
-        <View className='flex items-center'>
-            <View>
-                <Text>Hello Tony, What fruit salad combo do you want today?</Text>
+        <View className='flex items-center '>
+            <View className='flex flex-row w-[90%] relative mt-16'>
+                <Image source={require("../../assets/images/Group (2).png")} />
+                <Image className='absolute right-0 -bottom-6' source={require("../../assets/images/Group 25.png")} />
+            </View>
+            <View className='w-[90%] my-6'>
+                <Text className='text-[#27214D] font-jost-medium text-2xl'>
+                    Hello Tony, What fruit salad combo do you want today?</Text>
             </View>
             <View className='flex flex-row w-[90%]'>
                 <View>
@@ -33,7 +38,9 @@ export default function home() {
                 params: {
                     text: "Honey lime combo",
                     price: "2,000",
-            image: require("../../assets/images/Honey-Lime-Peach-Fruit-Salad-3-725x725-1-removebg-preview 1.png").toString(),
+           image: Image.resolveAssetSource(
+      require("../../assets/images/Honey-Lime-Peach-Fruit-Salad-3-725x725-1-removebg-preview 1.png")
+    )?.uri ?? "",
  },
   }}
             />
@@ -44,7 +51,9 @@ export default function home() {
                 params: {
                     text: "Berry mango combo",
                     price: "8,000",
-            image: require("../../assets/images/Glowing-Berry-Fruit-Salad-8-720x720-removebg-preview 1.png").toString(),
+            image: Image.resolveAssetSource(
+      require("../../assets/images/Glowing-Berry-Fruit-Salad-8-720x720-removebg-preview 1.png")
+    )?.uri ?? "",
  },
   }}
             />
@@ -66,7 +75,9 @@ export default function home() {
                 params: {
                     text: "Quinoa fruit salad",
                     price: "10,000",
-            image: require("../../assets/images/breakfast-quinoa-and-red-fruit-salad-134061-1-removebg-preview 2.png").toString(),
+            image: Image.resolveAssetSource(
+      require("../../assets/images/breakfast-quinoa-and-red-fruit-salad-134061-1-removebg-preview 2.png")
+    )?.uri ?? "",
  },
   }}
             />
@@ -79,7 +90,9 @@ export default function home() {
                 params: {
                     text: "Tropical fruit salad",
                     price: "10,000",
-            image: require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png").toString(),
+            image: Image.resolveAssetSource(
+      require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png")
+    )?.uri ?? "",
  },
   }}
             />
@@ -91,7 +104,9 @@ export default function home() {
                 params: {
                     text: "Tropical fruit salad",
                     price: "10,000",
-            image: require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png").toString(),
+                    image: Image.resolveAssetSource(
+      require("../../assets/images/Best-Ever-Tropical-Fruit-Salad8-WIDE-removebg-preview 1.png")
+    )?.uri ?? "",
  },
   }}
             />

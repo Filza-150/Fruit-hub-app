@@ -21,7 +21,7 @@ if (!fontsLoaded) return null;
     <StackScreen name="index" options={{headerShown: false}}/>
     <StackScreen name="firstConfirmation" options={{headerShown: false}}/>
     <StackScreen name="secondConfirmation" options={{headerShown: false}}/>
-    <StackScreen name="home" options={{headerShown: true}}/>
+    <StackScreen name="home" options={{headerShown: false}}/>
     <StackScreen name="product" options={{headerShown: false}}/>
   </Stack>;
 }

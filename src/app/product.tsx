@@ -8,16 +8,13 @@ export default function product() {
     price: string;
     image: string;
   }>();
-  console.log("Text:", text);
-console.log("Price:", price);
-console.log("Image:", image);
   return (
    <View className='flex-1 items-center bg-[#FFA451] relative'>
     <View className=' w-full items-center my-10'>
     {/* <Image source={require("../../assets/images/breakfast-quinoa-and-red-fruit-salad-134061-1-removebg-preview 2.png")} /> */}
 
     <Image
-          source={Number(image)}
+         source={{ uri: image }}
           className="w-64 h-64 object-cover"
           resizeMode="contain"
         />
